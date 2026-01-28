@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+
+ form{
+    padding: 20px;
+    gap: 20px;
+    background-color:rgb(81, 126, 81);
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+   
+ }
+ input,
+ button{
+    font-size: large;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-weight: 700;
+    
+   
+ }
+ button:active{
+    transform: scale(.93);
+    background-color: rgba(135, 135, 238, 0.74);
+ }
+ button:hover{
+    cursor: pointer;
+ }
