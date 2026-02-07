@@ -1,14 +1,57 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>class0</title>
-  </head>
-  <body>
-    
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghost Tap</title>
+<meta name="theme-color" content="#0f0f0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+  <!-- ...existing code... -->
+  <div id="splash">
+  <div style="font-size:80px;">🛡️</div>
+  <h2>Ghost Tap</h2>
+  <p>Silent SOS Protection</p>
+</div>
+
+    <div class="app">
+    <div style="font-size:70px;">🛡️</div>
+    <h1>Ghost Tap</h1>
+    <div id="status" class="status">Protection Active</div>
+    <p>Silent SOS running in background</p>
+
+    <button class="primary" onclick="triggerSOS()">
+    Setup Emergency Trigger
+  </button>
+  
+  <p id="log" style="margin-top:20px;color:#aaa;"></p>
+  
+  </div>
+   <script type="module" src="script.js"></script>
+</body>
 </html>
+  <!-- <div class="app">
+    <h1>🔥Habbit Streak Game🔥</h1>
+    <div class="card">
+      <input type="text" id="habbitInput" placeholder="Enter your habbit">
+      <button onclick="addHabbit()"> Add Habit</button>
+    </div>
+     <div class="card">
+      <h3>Your Habit</h3>
+      <p id="habitname">No habit yet</p>
+      <h2>Streak: <span id="streakCount">0</span> 🔥</h2>
+      <button onclick="markDone()">Mark Done Today</button>
+      <button onclick="resetStreak()">Reset</button>
+      <p id="status"></p>
+     </div>
+  </div> -->
+
+    
+
+  

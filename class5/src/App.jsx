@@ -15,7 +15,7 @@ const App = () => {
 
     newAllUsers.push(name)
 
-    console.log(newAllUsers)
+    console.log(newAllUsers) 
     setallUsers(newAllUsers)
     setName('')
   }

@@ -28,7 +28,7 @@ const copyUsers = [...allUsers]
 copyUsers.splice(idx,1)
 setAllUsers(copyUsers)
 }
-
+   
   return (
     <div className='h-screen bg-black text-white'>
       <form onSubmit={(e)=>{
@@ -47,7 +47,7 @@ setAllUsers(copyUsers)
         value={imageURL}
         onChange={(e)=>{
           setImageURL(e.target.value) }}
-        placeholder='Image URL'/>
+        placeholder='Image URL'/> 
 
         <input className= 'border-2 px-5 text-xl font-semibold py-2 rounded m-2 w-[48%]'
         type="text" 
